@@ -29,7 +29,7 @@
 * x6 Multifunction 
   * 4 character alphanumeric + colon
 * COMM1, COMM2 channel indicator
-  * 1 character numeric
+  * 1 character alphanumeric
 
 ## Lights
 * Multifunction button lights?
