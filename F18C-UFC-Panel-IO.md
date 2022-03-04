@@ -1,6 +1,6 @@
-![fcs_panel](https://user-images.githubusercontent.com/69278500/156393154-b59180da-f3cc-41aa-a25b-76f6627cf215.png)
-![fcs_panel_1](https://user-images.githubusercontent.com/69278500/156407789-e6235f58-692c-408e-9846-11c956e4d318.png)
-![fcs_panel_2](https://user-images.githubusercontent.com/69278500/156407795-83dd9b75-38d7-470b-8fdb-90706112a37f.png)
+# DCS Reference
+![ufc_panel_callouts_0](https://user-images.githubusercontent.com/69278500/156508785-2fcb6090-e18a-467f-93c3-d7d79ee78d8e.png)
+![ufc_panel_callouts_1](https://user-images.githubusercontent.com/69278500/156508790-b457f3bb-e5b1-406c-971a-8d669f43a293.png)
 
 # Inputs
 ## Pushbuttons
